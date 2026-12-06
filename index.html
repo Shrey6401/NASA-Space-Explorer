@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NASA - Astronomy Picture of the Day</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="site-header">
+        <a class="brand" href="#">
+            <span class="brand-mark">✦</span>
+            <span>NASA <span class="brand-light">/ Picture of the Day</span></span>
+        </a>
+
+        <span class="header-note">
+            Explore the universe, one day at a time
+        </span>
+    </header>
+
+    <main class="page-shell">
+
+        <section class="hero-copy">
+            <p class="eyebrow">ASTRONOMY PICTURE OF THE DAY</p>
+
+            <h1>
+                A little perspective.<br>
+                <span>A whole universe.</span>
+            </h1>
+
+            <p class="intro">
+                Discover the cosmos through a daily image or travel
+                back to any date in NASA's archive.
+            </p>
+        </section>
+
+        <!-- NASA Image Container -->
+        <section id="current-image-container" class="image-panel">
+
+            <div class="loading-state">
+                <span class="loader"></span>
+                <p>Loading today's view of the universe...</p>
+            </div>
+
+        </section>
+
+        <!-- Search and History Section -->
+        <section class="discovery-layout">
+
+            <div class="search-section">
+
+                <p class="eyebrow">THE NASA ARCHIVE</p>
+
+                <h2>Search another day</h2>
+
+                <p class="section-description">
+                    Choose a date and uncover the image NASA featured that day.
+                </p>
+
+                <form id="search-form">
+
+                    <label for="search-input">
+                        Select a date
+                    </label>
+
+                    <div class="form-row">
+
+                        <input
+                            type="date"
+                            id="search-input"
+                            name="date"
+                            required
+                        >
+
+                        <button type="submit" id="search-button">
+                            <span>Explore date</span>
+                            <span>↗</span>
+                        </button>
+
+                    </div>
+
+                    <p class="form-hint">
+                        Your searches are saved in this browser.
+                    </p>
+
+                </form>
+
+            </div>
+
+            <!-- Previous Searches -->
+            <aside class="history-section">
+
+                <div class="history-heading">
+
+                    <div>
+                        <p class="eyebrow">YOUR COLLECTION</p>
+                        <h2>Previous searches</h2>
+                    </div>
+
+                    <span id="history-count" class="history-count">0</span>
+
+                </div>
+
+                <ul id="search-history">
+                    <li class="empty-history">
+                        Your searched dates will appear here.
+                    </li>
+                </ul>
+
+            </aside>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <span>
+            Data provided by NASA's Astronomy Picture of the Day API
+        </span>
+
+        <span>Made for curious minds ✦</span>
+    </footer>
+
+</body>
+</html>
